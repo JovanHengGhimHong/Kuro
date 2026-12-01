@@ -1,0 +1,13 @@
+#kuro-extension-banner {
+  all: initial;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2147483647;
+  padding: 12px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+  font: 16px sans-serif;
+}
